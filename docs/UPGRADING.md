@@ -6,6 +6,7 @@ This guide will help you upgrade Composer Update Helper to newer versions.
 
 - [General Upgrade Process](#general-upgrade-process)
 - [Unreleased](#unreleased)
+- [To 2.1.3](#to-213)
 - [To 2.1.2](#to-212)
 - [To 2.1.1](#to-211)
 - [From 2.0.40 to 2.1.0](#from-2040-to-210)
@@ -75,6 +76,14 @@ This guide will help you upgrade Composer Update Helper to newer versions.
    If you have custom modifications, you may need to reapply them.
 
 ## Unreleased
+
+## To 2.1.3
+
+From **2.1.2**:
+
+```bash
+composer update nowo-tech/composer-update-helper
+```
 
 ## To 2.1.2
 
